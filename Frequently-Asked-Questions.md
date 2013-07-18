@@ -1,4 +1,56 @@
+### Table of Contents
 
+**[Overview](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#overview)**
+ - [What is the Great3 Challenge?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-is-the-great3-challenge)
+ - [What is the timeline of the challenge?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-is-the-timeline-of-the-challenge)
+ - [Who can enter?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#who-can-enter)
+ - [What if I don't know anything about astronomy/cosmology?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-if-i-dont-know-anything-about-astronomycosmology)
+ - [What is this GalSim thing you keep talking about?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-is-this-galsim-thing-you-keep-talking-about)
+ - [What do I need to be able to enter?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-do-i-need-to-be-able-to-enter)
+ - [How do I keep up-to-date on the challenge?  Do you have a mailing list?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-keep-up-to-date-on-the-challenge--do-you-have-a-mailing-list)
+
+**[Science](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#science)**
+ - [Where do the galaxy images come from?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-do-the-galaxy-images-come-from)
+ - [Did you consider complication X?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#did-you-consider-complication-x)
+
+**[Data](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#data)**
+ - [Where is the data?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-is-the-data)
+ - [What if my Internet connection isn't fast enough?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-if-my-internet-connection-isnt-fast-enough)
+
+**[Data Analysis](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#data-analysis)**
+ - [What if I don't know how to (correct for a PSF/combine multiple images/something else)?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-if-i-dont-know-how-to-correct-for-a-psfcombine-multiple-imagessomething-else)
+ - [I know how to do X, but not Y.  Can you match me up with somebody who can do Y, but not X?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#i-know-how-to-do-x-but-not-y--can-you-match-me-up-with-somebody-who-can-do-y-but-not-x)
+ - [Can I edit the scripts you're distributing through GitHub?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#can-i-edit-the-scripts-youre-distributing-through-github)
+
+**[Teams](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#teams)**
+ - [What makes a team?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-makes-a-team)
+ - [Can I be on more than one team?  With the same collaborators?  With different collaborators?
+By myself?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#can-i-be-on-more-than-one-team--with-the-same-collaborators--with-different-collaborators-by-myself)
+ - [Why are there asterisks next to some teams?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#why-are-there-asterisks-next-to-some-teams)
+
+**[Submissions](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#submissions)**
+ - [Where do I submit my results?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-do-i-submit-my-results)
+ - [What format do my results need to be in?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-format-do-my-results-need-to-be-in)
+
+**[Scoring](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#scoring)**
+ - [How are the submissions scored?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-are-the-submissions-scored)
+ - [How is the overall leaderboard calculated?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-is-the-overall-leaderboard-calculated)
+
+**[Using GitHub](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#using-github)**
+ - [Do I need an account to use GitHub?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#do-i-need-an-account-to-use-github)
+ - [How do I ask a question?  How do I report a problem?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-ask-a-question--how-do-i-report-a-problem)
+ - [How do I download the software to get started?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-download-the-software-to-get-started)
+ - [Why are you doing this on GitHub, anyway?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#why-are-you-doing-this-on-github-anyway)
+
+**[Meetings and Conferences](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#meetings-and-conferences)**
+ - [Do you have meetings or conferences?  If so, how do I get involved?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#do-you-have-meetings-or-conferences--if-so-how-do-i-get-involved)
+
+**[Other](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#other)**
+ - [Who's organizing this?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#whos-organizing-this)
+ - [What's this executive committee thing?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#whats-this-executive-committee-thing)
+ - [How do I get in touch with the organizers?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-get-in-touch-with-the-organizers)
+ - [Where can I find more information?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-can-i-find-more-information)
+ - [Where can I ask more questions?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-can-i-ask-more-questions)
 
 ## Overview
 ### What is the Great3 Challenge?
@@ -33,15 +85,6 @@ You do NOT need to know anything about weak lensing or shape measurement before 
 
 We do have a mailing list: [great3-participants](https://lists.andrew.cmu.edu/mailman/listinfo/great3-participants).  You can also watch this repository for updates if you have a GitHub account (click on the "Watch" button at the top of the page, and change your selection to "Watching").
 
-## Data
-### Where is the data?
-
-When it is released, the simulation data will be downloadable from http://great3.projects.phys.ucl.ac.uk/leaderboard/data.  Warning: it's about 2TB.
-
-### What if my Internet connection isn't fast enough?
-
-We have a limited number of hard drives containing all the data for participants who can't download everything.  You can apply to us to send one to you; you'll have to make a commitment to participate in the challenge, though.
-
 ## Science
 ### Where do the galaxy images come from?
 
@@ -50,6 +93,15 @@ We used Hubble Space Telescope data from the COSMOS project to make our RealGala
 ### Did you consider complication X?
 
 For detailed science questions, we refer you to the Great3 Handbook.
+
+## Data
+### Where is the data?
+
+When it is released, the simulation data will be downloadable from http://great3.projects.phys.ucl.ac.uk/leaderboard/data.  Warning: it's about 2TB.
+
+### What if my Internet connection isn't fast enough?
+
+We have a limited number of hard drives containing all the data for participants who can't download everything.  You can apply to us to send one to you; you'll have to make a commitment to participate in the challenge, though.
 
 ## Data Analysis
 ### What if I don't know how to (correct for a PSF/combine multiple images/something else)?
