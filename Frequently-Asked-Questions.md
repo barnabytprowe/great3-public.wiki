@@ -26,6 +26,7 @@
  - [What makes a team?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-makes-a-team)
  - [Can I be on more than one team?  With the same collaborators?  With different collaborators?
 By myself?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#can-i-be-on-more-than-one-team--with-the-same-collaborators--with-different-collaborators-by-myself)
+ - [What's the difference between a team and a method?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#whats-the-difference-between-a-team-and-a-method)
  - [Why are there asterisks next to some teams?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#why-are-there-asterisks-next-to-some-teams)
 
 **[Submissions](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#submissions)**
@@ -55,7 +56,7 @@ By myself?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked
 ## Overview
 ### What is the Great3 Challenge?
 
-The [Great3 Challenge](http://great3challenge.info) is a shape measurement challenge for [weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing). In order to learn about the universe with weak lensing, we have to understand how well we can actually measure the galaxy shapes that go into our measurements. This blinded challenge helps us see how the various methods compare to each other and how different effects impact our results.  We hope it will be useful both for people with existing shape measurement codes they'd like to test, and for people from non-astronomy fields who think this is an interesting computational problem and want to get involved.
+The [Great3 Challenge](http://great3challenge.info) is a shape measurement challenge for [weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing). In order to learn about the universe with weak lensing, we have to understand how well we can actually measure the galaxy shapes that go into our measurements. This blinded challenge helps us see how the various methods compare to each other and how different effects impact our results.  We hope it will be useful both for people with existing shape measurement codes they'd like to test, and for people from non-astronomy fields who think this is an interesting computational problem and want to get involved.  There is more detailed information in the Great3 Handbook.
     
 ### What is the timeline of the challenge? 
 
@@ -124,6 +125,12 @@ Any person or group of people doing analysis together.  The same team can submit
 ### Can I be on more than one team?  With the same collaborators?  With different collaborators? By myself?
 
 Yes; yes (see the previous question); yes; yes.
+
+### What's the difference between a team and a method?
+
+A *team* is a group of people working together; a *method* is a specific variety of analysis performed by a team.  You can submit more than one method to each branch, but only your highest-scoring method will appear on the leaderboards.  Regardless of how many methods you have, you may only make 1 submission per branch per day.  
+
+There is more information on what constitutes a method on the [Great3 leaderboard page](http://great3.projects.phys.ucl.ac.uk/leaderboard).
 
 ### Why are there asterisks next to some teams?
 
