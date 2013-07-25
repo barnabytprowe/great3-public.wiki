@@ -197,8 +197,8 @@ The executive committee contains the people who know the challenge parameters.  
 ### How do I get in touch with the organizers?
 
 You can:
-    - Open an issue on GitHub
-    - Send an email to challenge@great3challenge.info
+- Open an issue on GitHub
+- Send an email to challenge@great3challenge.info
 
 ### Where can I find more information?
 
