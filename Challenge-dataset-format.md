@@ -28,7 +28,7 @@ By construction the PSF is the same for subfields in a field for any given epoch
 
 ### Galaxy catalogs
 
-Galaxy catalogs stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy:
+Galaxy catalogs are stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy:
 
    * x position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
    * y position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
@@ -36,7 +36,7 @@ Galaxy catalogs stored as FITS tables, in files called **galaxy_catalog-###.fits
 
 ### Star catalogs
 
-Star catalogs stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels.  The first star in the catalog is precisely centered within a pixel, and the others have random sub-pixel offsets.
+Star catalogs are stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels.  The first star in the catalog is precisely centered within a pixel, and the others have random sub-pixel offsets.
 
 ### Subfield offsets
 
