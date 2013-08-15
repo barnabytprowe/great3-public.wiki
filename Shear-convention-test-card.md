@@ -1,0 +1,1 @@
+The x/y convention in our images, and the shear sign conventions, are illustrated in the test_card/ directory in this repository, or ![this image](https://github.com/barnabytprowe/great3-public/blob/master/test_card/GREAT3_test_card.png).
