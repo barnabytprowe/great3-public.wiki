@@ -1,6 +1,4 @@
-Currently, the challenge data is distributed in the form of gzipped tarfiles, one per branch.
-
-For example, one tarfile is control-ground-constant.tar.gz.  If you extract its contents using
+Currently, the challenge data is distributed in the form of gzipped tarfiles, one per branch.  For example, one tarfile is control-ground-constant.tar.gz.  If you extract its contents using
 
 ``tar xvfz control-ground-constant.tar.gz``
 
@@ -12,11 +10,15 @@ containing a large number of files.  Note that each tarball will result in a new
 
 The following types of files are included:
 
-1. The FITS images containing the 100x100 grids of galaxies are called **image-###-#.fits**.  The 3-digit number is the subfield index, which ranges from 0-199.  The 1-digit number is the epoch index.  For single-epoch branches (belonging to the "control", "real galaxy", and "variable PSF" experiments), there is just a single epoch with index 0.  For multi-epoch branches, there are 6 epochs with indices from 0-5.
+## Galaxy images
+
+The FITS images containing the 100x100 grids of galaxies are called **image-###-#.fits**.  The 3-digit number is the subfield index, which ranges from 0-199.  The 1-digit number is the epoch index.  For single-epoch branches (belonging to the "control", "real galaxy", and "variable PSF" experiments), there is just a single epoch with index 0.  For multi-epoch branches, there are 6 epochs with indices from 0-5.
 
 The grids correspond to 10x10 degree regions.  The pixel scale depends on the branch: for ground-based images, the pixel scale is 0.2 arcsec, whereas for space-based images, the pixel scale is 0.05 arcsec (single epoch branches) or 0.10 arcsec (multi-epoch branches).  The galaxies lie at the center of 48x48 pixel postage stamps, modulo sub-pixel offsets to be determined by the participants.
 
-2. The FITS images containing the star fields are called **starfield_image-###-#.fits**.  The meaning of the 3- and 1-digit numbers in the filename is the same as for the galaxy image files.  The format of the star fields depends on the branch: 
+## Star images
+
+The FITS images containing the star fields are called **starfield_image-###-#.fits**.  The meaning of the 3- and 1-digit numbers in the filename is the same as for the galaxy image files.  The format of the star fields depends on the branch: 
 
    * For branches with constant PSFs, there are 9 PSF images in the star field, one of which is perfectly centered within the pixel and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.
 
@@ -24,15 +26,22 @@ The grids correspond to 10x10 degree regions.  The pixel scale depends on the br
 
 By construction the PSF is the same for subfields in a field for any given epoch, but we distribute star fields for all subfields despite the fact that they are identical.  For variable PSF branches, stars are located at different locations in the starfields for different subfields, so they can be used together to better reconstruct the spatial variation of the PSF.
 
-3. Galaxy catalogs stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy:
+## Galaxy catalogs
+
+Galaxy catalogs stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy:
 
    * x position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
    * y position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
    * Object ID: a 9-digit identifier for this object.  This number encodes information about where the galaxy lies in the subfield and in the field containing that subfield.
 
-4. Star catalogs stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels.  The first star in the catalog is precisely centered within a pixel, and the others have random sub-pixel offsets.
+## Star catalogs
 
-5. Information about offsets of the subfield from the coordinate system defined by the field, in files called **subfield_offset-###.txt** and **subfield_offset-###.yaml** (the same information in two different formats).  These contain two numbers: the x and y offset of that subfield in units of degrees.  By definition they are (0, 0) for the first subfield in the field.
+Star catalogs stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels.  The first star in the catalog is precisely centered within a pixel, and the others have random sub-pixel offsets.
 
+## Subfield offsets
+
+Information about offsets of the subfield from the coordinate system defined by the field, in files called **subfield_offset-###.txt** and **subfield_offset-###.yaml** (the same information in two different formats).  These contain two numbers: the x and y offset of that subfield in units of degrees.  By definition they are (0, 0) for the first subfield in the field.
+
+## Deep field information
 
 There are also files with the same format and naming convention for the 5 "deep" subfields, which extend 1.5 magnitudes deeper.  These can be used to infer something about the galaxy p(e) or distributions of other properties, and results for shears should not be submitted.  These files have the same format as 1.-5. above, but the filenames all start with "deep".
