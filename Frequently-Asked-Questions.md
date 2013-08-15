@@ -60,7 +60,7 @@ The [Great3 Challenge](http://great3challenge.info) is a shape measurement chall
     
 ### What is the timeline of the challenge? 
 
-We plan to release the first simulations to the public in August 2013.  We'll start with the simplest simulations, so users can let us know about any problems or difficulties. The rest of the data set should be released about two months later.  Once we release the full data set, participants will have six months to submit their results.
+We will release the first simulations (an alpha release) to the public in August 2013.  We'll start with the simplest simulations, so users can let us know about any problems or difficulties. The rest of the data set should be released about two months later.  Once we release the full data set, participants will have six months to submit their results.
 
 ### Who can enter?
 
@@ -72,7 +72,7 @@ Please enter!  We're happy to answer questions, and you can check out the challe
 
 ### What is this GalSim thing you keep talking about?
 
-[GalSim: The modular galaxy image simulation toolkit](https://github.com/GalSim-developers/GalSim/) is an open-source software project, using object-oriented Python wrappers around C++ numerical routines.  It's also a public GitHub project.  We used it to generate all the images in the simulations for the challenge. You can download it yourself to make your own simulations or to use some of its routines as part of your data processing.
+[GalSim: The modular galaxy image simulation toolkit](https://github.com/GalSim-developers/GalSim/) is an open-source software project, using object-oriented Python wrappers around C++ numerical routines.  It's also a public GitHub project.  We used it to generate all the images in the simulations for the challenge. You can download it yourself to make your own simulations or to use some of its routines as part of your data processing.  While GalSim was initially developed with Great3 in mind, it is capable of making more complex simulations than those in Great3.
 
 ### What do I need to be able to enter?
 
@@ -89,7 +89,7 @@ We do have a mailing list: [great3-participants](https://lists.andrew.cmu.edu/ma
 ## Science
 ### Where do the galaxy images come from?
 
-We used Hubble Space Telescope data from the COSMOS project to make our RealGalaxy images, and parametric models such as Sersics to make the simpler images.  Both kinds were processed through GalSim to add shears, PSFs, etc.  There's more information on the RealGalaxies in the [SHERA paper](http://arxiv.org/abs/1107.4629), and more information on everything else in the forthcoming GalSim paper.
+We used Hubble Space Telescope data from the COSMOS project to make our RealGalaxy images, and parametric models such as Sersics to make the simpler images.  Both kinds were processed through GalSim to add shears, PSFs, etc.  There's more information on the RealGalaxies in the [SHERA paper](http://adsabs.harvard.edu/abs/2012MNRAS.420.1518M), and more information on everything else in the Great3 handbook and the forthcoming GalSim paper.
 
 ### Did you consider complication X?
 
@@ -98,7 +98,7 @@ For detailed science questions, we refer you to the Great3 Handbook.
 ## Data
 ### Where is the data?
 
-When it is released, the simulation data will be downloadable from http://great3.projects.phys.ucl.ac.uk/leaderboard/data.  Warning: it's about 2TB.
+When it is released, the simulation data will be downloadable from http://great3.projects.phys.ucl.ac.uk/leaderboard/data and a US mirror linked from that site.  Warning: it's about 2TB, downloadable in chunks corresponding to the branches of the challenge.
 
 ### What if my Internet connection isn't fast enough?
 
@@ -107,7 +107,7 @@ We have a limited number of hard drives containing all the data for participants
 ## Data Analysis
 ### What if I don't know how to (correct for a PSF/combine multiple images/something else)?
 
-When we release the full simulation data set, we plan to release a simple pipeline that can do each step of the processing. You can use that directly for the steps you can't complete yourself, or use it as a template for a new method of your own.  Or you can find collaborators to work with you.
+When we release the full simulation data set, we plan to release a simple pipeline that can do each step of the processing. You can use that directly for the steps you can't complete yourself, or use it as a template for a new method of your own.  Or you can find collaborators to work with you.  Also, you can opt to only participate in branches for which you have the software - there is no requirement to participate in all branches.
 
 ### I know how to do X, but not Y.  Can you match me up with somebody who can do Y, but not X?
 
@@ -115,7 +115,7 @@ If you need collaborators, we suggest [browsing the open issues](https://github.
 
 ### Can I edit the scripts you're distributing through GitHub?
 
-Of course!  You can't push your changes to this repository, though.  You're welcome to fork us or to edit locally.
+Of course!  You can't push your changes to this repository, though.  You're welcome to fork us or to edit locally.  Please post on the issue page if you have some improvement that you think would benefit others who are participating in the challenge that you'd like to share more widely.
 
 ## Teams
 ### What makes a team?
@@ -148,7 +148,7 @@ There is a complete and detailed description [here]() (forthcoming).
 ## Scoring
 ### How are the submissions scored?
 
-We have metrics to calculate how well the different teams are doing.  They're described in the Great3 Handbook.
+We have metrics to calculate how well the different teams are doing.  They're described in the Great3 Handbook, and calculated automatically based on submissions.
 
 ### How is the overall leaderboard calculated?
 
@@ -181,7 +181,7 @@ We've found that GitHub is an easy way to organize lots of people working on a p
 ## Meetings and Conferences
 ### Do you have meetings or conferences?  If so, how do I get involved?
 
-We do.  We have a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for registration and logistics.
+We do.  We have a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for registration and logistics.  There may be a mid-challenge meeting, and there will definitely be a meeting after the close of the challenge; watch the webpage for more information once it is available!
 
 ## Other
 ### Who's organizing this?
@@ -192,7 +192,7 @@ Rachel Mandelbaum and Barnaby Rowe are our fearless co-leaders.  There's also an
 
 ### What's this executive committee thing?
 
-The executive committee contains the people who know the challenge parameters.  It's not a blind challenge for them, so they're barred from winning the challenge, and they get asterisks next to their team names if they contribute to the leaderboards.  The members are, alphabetically: James Bosch, Chihway Chang, Frederic Courbin, Mandeep Gill, Michael Jarvis, Rachel Mandelbaum, Hironao Miyatake, Reiko Nakajima, Barnaby Rowe, Jason Rhodes, Melanie Simet, and Joe Zuntz.
+The executive committee contains the people who know the challenge parameters.  It's not a blind challenge for them, so they're barred from winning the challenge, and they get asterisks next to their team names if they contribute to the leaderboards.  The members are, alphabetically: Jim Bosch, Chihway Chang, Frederic Courbin, Mandeep Gill, Mike Jarvis, Rachel Mandelbaum, Hironao Miyatake, Reiko Nakajima, Barnaby Rowe, Jason Rhodes, Melanie Simet, and Joe Zuntz.
 
 ### How do I get in touch with the organizers?
 
@@ -202,7 +202,7 @@ You can:
 
 ### Where can I find more information?
 
-We suggest the [Great3 website](http://great3challenge.info/), the Great3 Handbook, the GalSim reference paper (forthcoming), and the [issues page of this repository](https://github.com/barnabytprowe/great3-public/issues).
+We suggest the [Great3 website](http://great3challenge.info/), the Great3 Handbook, the GalSim reference paper (forthcoming), the [leader board website](http://great3.projects.phys.ucl.ac.uk/leaderboard/), and the [issues page of this repository](https://github.com/barnabytprowe/great3-public/issues).
 
 ### Where can I ask more questions?
 
