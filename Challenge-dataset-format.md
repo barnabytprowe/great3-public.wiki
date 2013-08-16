@@ -1,4 +1,4 @@
-Currently, the challenge data is distributed in the form of gzipped tarfiles, one per branch.  For example, one tarfile is control-ground-constant.tar.gz.  If you extract its contents using
+Currently, the challenge data is distributed in the form of gzipped tarfiles, one per branch.  For example, one tarfile is `control-ground-constant.tar.gz`.  If you extract its contents using
 
 ``tar xvfz control-ground-constant.tar.gz``
 
@@ -6,7 +6,7 @@ then it will create a directory structure,
 
 ``control/ground/constant/``
 
-containing a large number of files.  Note that each tarball will result in a new directory of the form experiment/observation_type/shear_type/.
+containing a large number of files.  Note that each tarball will result in a new directory of the form `experiment/observation_type/shear_type/`.
 
 The following types of files are included:
 
