@@ -56,7 +56,7 @@ By myself?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked
 ## Overview
 ### What is the Great3 Challenge?
 
-The [Great3 Challenge](http://great3challenge.info) is a shape measurement challenge for [weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing). In order to learn about the universe with weak lensing, we have to understand how well we can actually measure the galaxy shapes that go into our measurements. This blinded challenge helps us see how the various methods compare to each other and how different effects impact our results.  We hope it will be useful both for people with existing shape measurement codes they'd like to test, and for people from non-astronomy fields who think this is an interesting computational problem and want to get involved.  There is more detailed information in the Great3 Handbook.
+The [Great3 Challenge](http://great3challenge.info) is a shape measurement challenge for [weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing). In order to learn about the universe with weak lensing, we have to understand how well we can actually measure the galaxy shapes that go into our measurements. This blinded challenge helps us see how the various methods compare to each other and how different effects impact our results.  We hope it will be useful both for people with existing shape measurement codes they'd like to test, and for people from non-astronomy fields who think this is an interesting computational problem and want to get involved.  There is more detailed information in the [Great3 Handbook](http://arxiv.org/abs/1308.4982).
     
 ### What is the timeline of the challenge? 
 
@@ -68,7 +68,7 @@ Anyone can enter!  You can enter by yourself or in a team.
     
 ### What if I don't know anything about astronomy/cosmology?
 
-Please enter!  We're happy to answer questions, and you can check out the challenge handbook for more information on the science.
+Please enter!  We're happy to answer questions, and you can check out the [challenge handbook](http://arxiv.org/abs/1308.4982) for more information on the science.
 
 ### What is this GalSim thing you keep talking about?
 
@@ -80,7 +80,7 @@ This is a data-processing challenge, so we assume you're familiar with handling 
 
 The pre-submission scripts on this repository, which take the galaxy shapes you've measured and turn them into summary files to upload on the submission website, are written in Python.  You don't need to understand Python to use them, though you do need a Python installation. Of course, you can also write your own scripts.
 
-You do NOT need to know anything about weak lensing or shape measurement before you begin. We have an overview in the handbook, and you can also follow the steps of the simple pipeline once it is released.
+You do NOT need to know anything about weak lensing or shape measurement before you begin. We have an overview in the [handbook](http://arxiv.org/abs/1308.4982), and you can also follow the steps of the simple pipeline once it is released.
 
 ### How do I keep up-to-date on the challenge?  Do you have a mailing list?
 
@@ -89,11 +89,11 @@ We do have a mailing list: [great3-participants](https://lists.andrew.cmu.edu/ma
 ## Science
 ### Where do the galaxy images come from?
 
-We used Hubble Space Telescope data from the COSMOS project to make our RealGalaxy images, and parametric models such as Sersics to make the simpler images.  Both kinds were processed through GalSim to add shears, PSFs, etc.  There's more information on the RealGalaxies in the [SHERA paper](http://adsabs.harvard.edu/abs/2012MNRAS.420.1518M), and more information on everything else in the Great3 handbook and the forthcoming GalSim paper.
+We used Hubble Space Telescope data from the COSMOS project to make our RealGalaxy images, and parametric models such as Sersics to make the simpler images.  Both kinds were processed through GalSim to add shears, PSFs, etc.  There's more information on the RealGalaxies in the [SHERA paper](http://adsabs.harvard.edu/abs/2012MNRAS.420.1518M), and more information on everything else in the Great3 [handbook](http://arxiv.org/abs/1308.4982) and the forthcoming GalSim paper.
 
 ### Did you consider complication X?
 
-For detailed science questions, we refer you to the Great3 Handbook.
+For detailed science questions, we refer you to the [Great3 Handbook](http://arxiv.org/abs/1308.4982).
 
 ## Data
 ### Where is the data?
@@ -148,11 +148,11 @@ There is a complete and detailed description [here]() (forthcoming).
 ## Scoring
 ### How are the submissions scored?
 
-We have metrics to calculate how well the different teams are doing.  They're described in the Great3 Handbook, and calculated automatically based on submissions.
+We have metrics to calculate how well the different teams are doing.  They're described in the [Great3 Handbook](http://arxiv.org/abs/1308.4982), and calculated automatically based on submissions.
 
 ### How is the overall leaderboard calculated?
 
-We give teams points for their placements on individual leaderboards, up to their best 5 placements, and the team with the most points wins.  More detail can be found in the Great3 Handbook.
+We give teams points for their placements on individual leaderboards, up to their best 5 placements, and the team with the most points wins.  More detail can be found in the [Great3 Handbook](http://arxiv.org/abs/1308.4982).
 
 ## Using GitHub
 ### Do I need an account to use GitHub?
@@ -202,7 +202,7 @@ You can:
 
 ### Where can I find more information?
 
-We suggest the [Great3 website](http://great3challenge.info/), the Great3 Handbook, the GalSim reference paper (forthcoming), the [leader board website](http://great3.projects.phys.ucl.ac.uk/leaderboard/), and the [issues page of this repository](https://github.com/barnabytprowe/great3-public/issues).
+We suggest the [Great3 website](http://great3challenge.info/), the [Great3 Handbook](http://arxiv.org/abs/1308.4982), the GalSim reference paper (forthcoming), the [leader board website](http://great3.projects.phys.ucl.ac.uk/leaderboard/), and the [issues page of this repository](https://github.com/barnabytprowe/great3-public/issues).
 
 ### Where can I ask more questions?
 
