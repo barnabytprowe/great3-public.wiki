@@ -30,7 +30,7 @@ By construction the PSF is the same for subfields in a field for any given epoch
 
 Galaxy catalogs are stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy:
 
-   * x position in the image, in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  It does not include information about sub-pixel centroid offsets.
+   * x position in the image, in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  It does not include information about sub-pixel centroid offsets.  For example, "23" means it is at the center of a 48x48 postage stamp, so in a 1-indexed convention, the centroid would be at the edge between pixels 24 and 25 along the x direction.
    * y position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
    * Object ID: a 9-digit identifier for this object.  This number encodes information about where the galaxy lies in the subfield and in the field containing that subfield.
 
