@@ -20,7 +20,7 @@ The grids correspond to 10x10 degree regions.  The pixel scale depends on the br
 
 The FITS images containing the star fields are called **starfield_image-###-#.fits**.  The meaning of the 3- and 1-digit numbers in the filename is the same as for the galaxy image files.  The format of the star fields depends on the branch: 
 
-   * For branches with constant PSFs, there are 9 PSF images in the star field, one of which is perfectly centered within the pixel and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.
+   * For branches with constant PSFs, there are 9 PSF images in the star field, one of which is perfectly centered within the 48x48 postage stamp (i.e., centered on a corner where 4 pixels meet) and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.
 
    * For branches with variable PSFs, there are a large number of stars in the star field, the stars do not lie on a grid, and noise is included in the images.
 
@@ -30,13 +30,13 @@ By construction the PSF is the same for subfields in a field for any given epoch
 
 Galaxy catalogs are stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy:
 
-   * x position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
+   * x position in the image, in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  It does not include information about sub-pixel centroid offsets.
    * y position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
    * Object ID: a 9-digit identifier for this object.  This number encodes information about where the galaxy lies in the subfield and in the field containing that subfield.
 
 ### Star catalogs
 
-Star catalogs are stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels.  The first star in the catalog is precisely centered within a pixel, and the others have random sub-pixel offsets.
+Star catalogs are stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  The first star in the catalog is precisely centered within a postage stamp, meaning the centroid is at a corner where 4 pixels meet since the stamps have an even number of pixels; the others have random sub-pixel offsets.
 
 ### Subfield offsets
 
