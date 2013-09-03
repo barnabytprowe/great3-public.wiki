@@ -14,7 +14,7 @@ The following types of files are included:
 
 The FITS images containing the 100x100 grids of galaxies are called **image-###-#.fits**.  The 3-digit number is the subfield index, which ranges from 0-199.  The 1-digit number is the epoch index.  For single-epoch branches (belonging to the "control", "real galaxy", and "variable PSF" experiments), there is just a single epoch with index 0.  For multi-epoch branches, there are 6 epochs with indices from 0-5.
 
-The grids correspond to 10x10 degree regions.  The pixel scale depends on the branch: for ground-based images, the pixel scale is 0.2 arcsec, whereas for space-based images, the pixel scale is 0.05 arcsec (single epoch branches) or 0.10 arcsec (multi-epoch branches).  The galaxies lie at the center of 48x48 pixel postage stamps, modulo sub-pixel offsets to be determined by the participants.
+The grids correspond to 10x10 degree regions.  The pixel scale depends on the branch: for ground-based images, the pixel scale is 0.2 arcsec, whereas for space-based images, the pixel scale is 0.05 arcsec (single epoch branches) or 0.10 arcsec (multi-epoch branches).  For all but single-epoch space simulations, the galaxies lie at the center of 48x48 pixel postage stamps, modulo sub-pixel offsets to be determined by the participants; for single-epoch space simulations, due to the small pixel scales, we use 96x96 postage stamps.  Note that the postage stamp sizes can be deduced automatically from the catalogs described below, since the galaxy (x, y) positions are always at the centers of postage stamps.
 
 ### Star images
 
@@ -22,7 +22,7 @@ The FITS images containing the star fields are called **starfield_image-###-#.fi
 
    * For branches with constant PSFs, there are 9 PSF images in the star field, one of which is perfectly centered within the 48x48 postage stamp (i.e., centered on a corner where 4 pixels meet) and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.
 
-   * For branches with variable PSFs, there are a large number of stars in the star field, the stars do not lie on a grid, and noise is included in the images.
+   * For branches with variable PSFs, there are a large number of stars in the star field.  For convenience, we have distributed them as postage stamps on grids, however the observed positions do not correspond to the true positions, which are given in the catalog.  Noise is included in the images, so the stars have an observationally-motivated S/N distribution from 25 to 400.
 
 By construction the PSF is the same for subfields in a field for any given epoch, but we distribute star fields for all subfields despite the fact that they are identical.  For variable PSF branches, stars are located at different locations in the starfields for different subfields, so they can be used together to better reconstruct the spatial variation of the PSF.
 
@@ -34,9 +34,13 @@ Galaxy catalogs are stored as FITS tables, in files called **galaxy_catalog-###.
    * y position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
    * Object ID: a 9-digit identifier for this object.  This number encodes information about where the galaxy lies in the subfield and in the field containing that subfield.
 
+Galaxy catalogs for variable PSF branches have additional information relating to how the galaxy lies with respect to the tiles on which the PSF is defined.  Once those branches are released, this wiki will be updated to describe that additional information.
+
 ### Star catalogs
 
 Star catalogs are stored as FITS tables, in files called **star_catalog-###-#.fits**.  These files have 2 entries per star: the x and y positions in the image in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  The first star in the catalog is precisely centered within a postage stamp, meaning the centroid is at a corner where 4 pixels meet since the stamps have an even number of pixels; the others have random sub-pixel offsets.
+
+Star catalogs for variable PSF branches have additional information relating to how the star lies with respect to the tiles on which the PSF is defined.  This is particularly important since the gridded star positions bear no relation to the simulated star position within the field.  Once those branches are released, this wiki will be updated to describe that additional information.
 
 ### Subfield offsets
 
