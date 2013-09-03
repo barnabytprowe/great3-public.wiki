@@ -2,6 +2,8 @@ As described in the handbook, the dataset being released in August 2013 is an "a
 
 The basic caveat that these simulations may have minor issues and bugs; while we will be carrying out validation, we would welcome participants to raise any problems/issues they find!
 
-Aside from this basic caveat, here is a list of known issues (to be expanded as issues arise):
+The dataset was updated to a new version as of Sept. 3.  Issues that are now solved include:
 
-1. As described in the handbook, each of the branches with constant shear and PSF contains 200 fields, each with 1 "subfield".  However, just in this alpha release, there are only 10 different values of shear rather than 200.  This will be rectified in the final release of simulated data.
+1. Some inconsistency in field/subfield relationships with what was described in the handbook.
+
+2. The single-epoch, spaced based postage stamps were too small for some of the more elongated galaxies.  We have doubled the postage stamp size for all single-epoch space sims.  This is not necessary for ground simulations, which have much larger pixels, or even for multi-epoch space sims, which have pixels that are twice as large as single-epoch space sims.
