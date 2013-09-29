@@ -181,7 +181,7 @@ We've found that GitHub is an easy way to organize lots of people working on a p
 ## Meetings and Conferences
 ### Do you have meetings or conferences?  If so, how do I get involved?
 
-We do.  We have a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for registration and logistics.  There may be a mid-challenge meeting, and there will definitely be a meeting after the close of the challenge; watch the webpage for more information once it is available!
+We do.  We had a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for information and for PDFs of talks.  There may be a mid-challenge meeting, and there will definitely be a meeting after the close of the challenge at Carnegie Mellon; watch the webpage for more information once it is available!
 
 ## Other
 ### Who's organizing this?
