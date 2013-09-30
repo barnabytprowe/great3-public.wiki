@@ -18,6 +18,7 @@ For each branch individually, submit a single text file containing a whitespace-
 2. bin angle (in degrees) for the correlation function
 3. E-mode aperture mass
 4. B-mode aperture mass 
+
 [5.] aperture mass error
 
 All fields for the branch should appear in this catalog (so you will have a number of lines in this catalog equal to [the number of bins per field] * [the number of fields in the branch]).  Note that we do not currently use the error statistic, so you may ignore or populate this column with zeros if you like.  We reserve the right to use it in the future.
