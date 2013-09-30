@@ -22,4 +22,4 @@ For each branch individually, submit a single text file containing a five-column
 
 All fields for the branch should appear in this catalog (so you will have a number of lines in this catalog equal to [the number of bins per field] * [the number of fields in the branch]).  Note that we do not currently use the error statistic, so you may populate this column with zeros if you like.  We reserve the right to use it in the future.
 
-The correlation function aperture masses should be analyzed at a set of angles from 0.02-10 degrees, in 15 logarithmically-spaced bins.  The center points of the bins should therefore at the angles [0.0246, 0.0372, 0.0563, 0.0853, 0.1290, 0.1953, 0.2955, 0.4472, 0.6768, 1.0242, 1.5499, 2.3455, 3.5495, 5.3716, 8.1289]. 
+The correlation function aperture masses should be analyzed at a set of angles from 0.02-10 degrees, in 15 logarithmically-spaced bins.  The center points of the bins (calculated as a simple mean of minimum and maximum angle) should therefore fall at the angles [0.0246, 0.0372, 0.0563, 0.0853, 0.1290, 0.1953, 0.2955, 0.4472, 0.6768, 1.0242, 1.5499, 2.3455, 3.5495, 5.3716, 8.1289]. 
