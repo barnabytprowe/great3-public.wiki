@@ -28,7 +28,7 @@ By construction the PSF is the same for subfields in a field for any given epoch
 
 ### Galaxy catalogs
 
-Galaxy catalogs are stored as FITS tables, in files called **galaxy_catalog-###.fits**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy for the case of constant PSF, or 9 for the case of variable PSF.  We first describe the 3 entries that are in _all_ galaxy catalogs:
+Galaxy catalogs are stored as FITS and ascii tables, in files called **galaxy_catalog-###.fits** and **galaxy_catalog-###.txt**.  The meaning of the 3-digit number in the filename is the same as for the galaxy image files.  These files have 3 entries per galaxy for the case of constant PSF, or 9 for the case of variable PSF.  We first describe the 3 entries that are in _all_ galaxy catalogs:
 
    * x position in the image, in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  It does not include information about sub-pixel centroid offsets.  For example, "23" means it is at the center of the first postage stamp, with 48 pixels on a side, so in a 1-indexed convention, the centroid would be at the edge between pixels 24 and 25 along the x direction.
    * y position in the image, in units of pixels, zero-indexed.  It does not include information about sub-pixel centroid offsets.
@@ -42,7 +42,7 @@ Galaxy catalogs for variable PSF branches have additional information relating t
 
 ### Star catalogs
 
-Star catalogs are stored as FITS tables, in files called **star_catalog-###-#.fits**.  For constant PSF branches, these files have 2 entries per star: the x and y positions in the image in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  The first star in the catalog is precisely centered within a postage stamp, meaning the centroid is at a corner where 4 pixels meet since the stamps have an even number of pixels; the others have random sub-pixel offsets.
+Star catalogs are stored as FITS and ascii tables, in files called **star_catalog-###-#.fits** and **star_catalog-###-#.txt**.  For constant PSF branches, these files have 2 entries per star: the x and y positions in the image in units of pixels, zero-indexed (contrary to the FITS and Fortran conventions, but consistent with C/C++ and python).  The first star in the catalog is precisely centered within a postage stamp, meaning the centroid is at a corner where 4 pixels meet since the stamps have an even number of pixels; the others have random sub-pixel offsets.
 
 Star catalogs for variable PSF branches have additional information relating to how the star lies with respect to the tiles on which the PSF is defined.  This is particularly important since the gridded star positions bear no relation to the simulated star position within the field.  In addition to the x and y positions of the postage stamp, the star catalogs for variable PSF branches also include the following information:
 
