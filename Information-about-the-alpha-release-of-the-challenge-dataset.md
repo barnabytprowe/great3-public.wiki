@@ -1,3 +1,5 @@
+**Warning: alpha release is now out of date; please use the new release as of Oct 17, 2013.  This page has been preserved for historical purposes only...**
+
 As described in the handbook, the dataset being released in August 2013 is an "alpha release".  Thorough validation of this set of simulations will take place over the next ~2 months before the release of the full, final dataset.  
 
 The basic caveat that these simulations may have minor issues and bugs; while we will be carrying out validation, we would welcome participants to raise any problems/issues they find!
