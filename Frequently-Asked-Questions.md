@@ -60,7 +60,7 @@ The [Great3 Challenge](http://great3challenge.info) is a shape measurement chall
     
 ### What is the timeline of the challenge? 
 
-We will release the first simulations (an alpha release) to the public in August 2013.  We'll start with the simplest simulations, so users can let us know about any problems or difficulties. The rest of the data set should be released about two months later.  Once we release the full data set, participants will have six months to submit their results.
+We released the first simulations (an alpha release) to the public in August 2013.  After a 2-month validation period, we released a slightly [improved version](https://github.com/barnabytprowe/great3-public/wiki/Information-about-the-beta-release-of-the-challenge-dataset) as a beta release on October 18, 2013, with half the branches being made available at this time and the rest in one month.  This release marks the start of the 6-month challenge period, with the challenge ending April 30, 2013.
 
 ### Who can enter?
 
@@ -181,7 +181,7 @@ We've found that GitHub is an easy way to organize lots of people working on a p
 ## Meetings and Conferences
 ### Do you have meetings or conferences?  If so, how do I get involved?
 
-We do.  We had a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for information and for PDFs of talks.  There may be a mid-challenge meeting, and there will definitely be a meeting after the close of the challenge at Carnegie Mellon; watch the webpage for more information once it is available!
+We do.  We had a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for information and for PDFs of talks.  A mid-challenge meeting is being planned - see preliminary announcement [here](http://www.great3challenge.info/?q=node/19), with more information to follow shortly.  There will definitely be a meeting after the close of the challenge at Carnegie Mellon University in Pittsburgh, PA, USA; watch the webpage for more information!
 
 ## Other
 ### Who's organizing this?
