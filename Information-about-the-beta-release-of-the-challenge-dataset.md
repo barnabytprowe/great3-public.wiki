@@ -1,0 +1,2 @@
+As described in the handbook, the dataset that was released in August 2013 is an "alpha release". Validation of this set of simulations took place over the ~2 months before the release of more branches on Oct. 18, 2013.
+The purpose of this page is to collect any known issues with this beta release, which should hopefully be the final dataset (though additional validation will take place in the next ~month).
