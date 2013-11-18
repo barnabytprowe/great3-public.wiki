@@ -56,7 +56,7 @@ Information about offsets of the subfield from the coordinate system defined by 
 
 ### Dithers
 
-For the multiepoch imaging, we provide information about the x- and y-dithers between different epochs, unlike in reality where observers must determine this empirically (which is its own separate, complex software problem).  In our simulations, these dithers are sub-pixel distances given in files called **epoch_dither-###-#.txt** and **epoch_dither-###-#.yaml** (the same information in two different formats).  These contain two numbers: the x and y dither of that epoch relative to epoch 0, in units of pixels.  By definition they are (0, 0) for single epoch simulations.
+For the multiepoch imaging, we provide information about the x- and y-dithers between different epochs, unlike in reality where observers must determine this empirically (which is its own separate, complex software problem).  In our simulations, these dithers are sub-pixel distances given in files called **epoch_dither-###-#.txt** and **epoch_dither-###-#.yaml** (the same information in two different formats).  These contain two numbers: the x and y dither of that epoch relative to an underlying common reference origin, in units of pixels.  These dithers are defined in the sense that corresponds with the shift of apparent galaxy positions between epochs:  if epoch 0 has x_dither_0 and epoch 1 has x_dither_1 > x_dither_0, then the images in epoch 1 will all appear shifted by an amount x_dither_1 - x_dither_0 along the FITS positive x direction relative to the images in epoch 0.  By definition they are (0, 0) for single epoch simulations.
 
 ### Deep field information
 
