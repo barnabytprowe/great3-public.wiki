@@ -20,7 +20,7 @@ The grids correspond to 10x10 degree regions.  The pixel scale depends on the br
 
 The FITS images containing the star fields are called **starfield_image-###-#.fits**.  The meaning of the 3- and 1-digit numbers in the filename is the same as for the galaxy image files.  The format of the star fields depends on the branch: 
 
-   * For branches with constant PSFs, there are 9 PSF images in the star field, one of which is perfectly centered within the 48x48 postage stamp (i.e., centered on a corner where 4 pixels meet) and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.
+   * For branches with constant PSFs, there are 9 PSF images in the star field, one of which is perfectly centered within the 48x48 postage stamp (i.e., centered on a corner where 4 pixels meet) and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.  For the multiepoch experiment, the stars that are offset have different offsets in each epoch.
 
    * For branches with variable PSFs, there are a large number of stars in the star field.  For convenience, we have distributed them as postage stamps on grids, however the observed positions do not correspond to the true (random) positions, which are given in the catalog.  Noise is included in the images, so the stars have an observationally-motivated S/N distribution from 25 to 400.
 
