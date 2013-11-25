@@ -60,7 +60,7 @@ The [Great3 Challenge](http://great3challenge.info) is a shape measurement chall
     
 ### What is the timeline of the challenge? 
 
-We released the first simulations (an alpha release) to the public in August 2013.  After a 2-month validation period, we released a slightly [improved version](https://github.com/barnabytprowe/great3-public/wiki/Information-about-the-beta-release-of-the-challenge-dataset) as a beta release on October 18, 2013, with half the branches being made available at this time and the rest in one month.  This release marks the start of the 6-month challenge period, with the challenge ending April 30, 2013.
+We released the first simulations (an alpha release) to the public in August 2013.  After a 2-month validation period, we released a slightly [improved version](https://github.com/barnabytprowe/great3-public/wiki/Information-about-the-beta-release-of-the-challenge-dataset) as a beta release on October 18, 2013, with 12 branches being made available at this time.  This release marks the start of the 6-month challenge period, with the challenge ending April 30, 2013.  The challenge moved from beta release to regular challenge phase in late November.
 
 ### Who can enter?
 
@@ -134,7 +134,7 @@ There is more information on what constitutes a method on the [Great3 leaderboar
 
 ### Why are there asterisks next to some teams?
 
-Teams with members from the Great3 Executive Committee are not eligible to win, so they get asterisks next to their names.  They won't be counted for prizes (so, if a team with an asterisk gets the highest score in a branch, and a team without an asterisk gets the second-highest score, the team with the second-highest score would still get the first-place points).
+Teams with significant contributions from members of the Great3 Executive Committee are not eligible to win, so they get asterisks next to their names.  They won't be counted for prizes (so, if a team with an asterisk gets the highest score in a branch, and a team without an asterisk gets the second-highest score, the team with the second-highest score would still get the first-place points).
 
 ## Submissions
 ### Where do I submit my results?
@@ -143,7 +143,7 @@ On the [Great3 leaderboard website](http://great3.projects.phys.ucl.ac.uk/leader
 
 ### What format do my results need to be in?
 
-There is a complete and detailed description [here]() (forthcoming).
+There is a complete and detailed description [here](https://github.com/barnabytprowe/great3-public/wiki/Submission-format).
 
 ## Scoring
 ### How are the submissions scored?
@@ -181,7 +181,7 @@ We've found that GitHub is an easy way to organize lots of people working on a p
 ## Meetings and Conferences
 ### Do you have meetings or conferences?  If so, how do I get involved?
 
-We do.  We had a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for information and for PDFs of talks.  A mid-challenge meeting is being planned - see preliminary announcement [here](http://www.great3challenge.info/?q=node/19), with more information to follow shortly.  There will definitely be a meeting after the close of the challenge at Carnegie Mellon University in Pittsburgh, PA, USA; watch the webpage for more information!
+We do.  We had a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for information and for PDFs of talks.  A mid-challenge meeting is being planned for early January - see announcement [here](http://www.great3challenge.info/?q=midchallengeworkshop), including instructions for how to register.  There will definitely be a meeting after the close of the challenge at Carnegie Mellon University in Pittsburgh, PA, USA; watch the webpage for more information!
 
 ## Other
 ### Who's organizing this?
@@ -192,7 +192,7 @@ Rachel Mandelbaum and Barnaby Rowe are our fearless co-leaders.  There's also an
 
 ### What's this executive committee thing?
 
-The executive committee contains the people who know the challenge parameters.  It's not a blind challenge for them, so they're barred from winning the challenge, and they get asterisks next to their team names if they contribute to the leaderboards.  The members are, alphabetically: Jim Bosch, Chihway Chang, Frederic Courbin, Mandeep Gill, Mike Jarvis, Rachel Mandelbaum, Hironao Miyatake, Reiko Nakajima, Barnaby Rowe, Jason Rhodes, Melanie Simet, and Joe Zuntz.
+The executive committee contains the people who know the challenge parameters.  It's not a blind challenge for them, so they're barred from winning the challenge, and they get asterisks next to their team names if they contribute in a significant way to the method used by that team.  The members are, alphabetically: Jim Bosch, Chihway Chang, Frederic Courbin, Mandeep Gill, Mike Jarvis, Rachel Mandelbaum, Hironao Miyatake, Reiko Nakajima, Barnaby Rowe, Jason Rhodes, Melanie Simet, and Joe Zuntz.
 
 ### How do I get in touch with the organizers?
 
