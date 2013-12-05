@@ -1,4 +1,4 @@
-This page describes the files to be uploaded to [the leaderboard website](http://great3.projects.phys.ucl.ac.uk/leaderboard) for scoring.  This is the automatic output of the script `presubmission_scripts/presubmission.py`, and no changes are necessary if you use that script.  If you wish to do your own analysis, though, this is the format you'll need to have your submission scored properly.  You can check whether you are consistent with this format using the script `presubmission_scripts/check_submission.py`.
+This page describes the files to be uploaded to [the leaderboard website](http://great3.projects.phys.ucl.ac.uk/leaderboard) for scoring.  This is the automatic output of the script `presubmission_script/presubmission.py`, and no changes are necessary if you use that script.  If you wish to do your own analysis, though, this is the format you'll need to have your submission scored properly.  You can check whether you are consistent with this format using the script `presubmission_script/check_submission.py`.
 
 ### Constant-shear branches
 
