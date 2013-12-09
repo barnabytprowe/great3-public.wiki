@@ -76,9 +76,11 @@ Please enter!  We're happy to answer questions, and you can check out the [chall
 
 ### What do I need to be able to enter?
 
-This is a data-processing challenge, so we assume you're familiar with handling large amounts of data (multiple TB).  If you want to use some of the analysis software we're distributing, you should also be familiar with installing and running programs from the command line in a Unix-like environment.  We plan on distributing a simple end-to-end pipeline to analyze the data, but it won't be good enough to win the challenge. We suggest writing or using your own software for at least some of the analysis steps.  
+This is a data-processing challenge, so we assume you're familiar with handling large amounts of data (multiple TB).  If you want to use some of the analysis software we're distributing, you should also be familiar with installing and running programs from the command line in a Unix-like environment.
 
-The pre-submission scripts on this repository, which take the galaxy shapes you've measured and turn them into summary files to upload on the submission website, are written in Python.  You don't need to understand Python to use them, though you do need a Python installation. Of course, you can also write your own scripts.
+Currently there is a [script available](https://github.com/barnabytprowe/great3-public/wiki/Public-software-associated-with-the-challenge) for co-adding multiple images together to create a deeper, stacked image.  This example script, called `coadd_multiepoch.py`, is designed to provide a basic solution to running pipelines on the `multiepoch`/DimSum experiment data.  We plan on distributing a simple end-to-end pipeline to analyze the data, but it won't be good enough to win the challenge.  We suggest writing or using your own software for at least some of the analysis steps.  
+
+There are also pre-submission scripts on this repository (see [here](https://github.com/barnabytprowe/great3-public/wiki/Public-software-associated-with-the-challenge)), which take the galaxy shapes you've measured and turn them into summary files to upload on the submission website.  These scripts, and the example script described above, are written in Python.  You don't need to understand Python to use them, though you do need a Python installation. Of course, you can also write your own scripts.
 
 You do NOT need to know anything about weak lensing or shape measurement before you begin. We have an overview in the [handbook](http://arxiv.org/abs/1308.4982), and you can also follow the steps of the simple pipeline once it is released.
 
