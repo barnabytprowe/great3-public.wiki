@@ -16,11 +16,13 @@ The FITS images containing the 100x100 grids of galaxies are called **image-###-
 
 The grids correspond to 10x10 degree regions.  The pixel scale depends on the branch: for ground-based images, the pixel scale is 0.2 arcsec, whereas for space-based images, the pixel scale is 0.05 arcsec (single epoch branches) or 0.10 arcsec (multi-epoch branches).  For all but single-epoch space simulations, the galaxies lie at the center of 48x48 pixel postage stamps, modulo sub-pixel offsets to be determined by the participants; for single-epoch space simulations, due to the small pixel scales, we use 96x96 postage stamps.  Note that the postage stamp sizes can be deduced automatically from the catalogs described below, since the galaxy (x, y) positions are always at the centers of postage stamps.
 
+Important reminder: if using pyfits to extract the postage stamps from the 100x100 grids, please remember that the pyfits indexing convention is [y, x] instead of the usual (x, y).
+
 ### Star images
 
 The FITS images containing the star fields are called **starfield_image-###-#.fits**.  The meaning of the 3- and 1-digit numbers in the filename is the same as for the galaxy image files.  The format of the star fields depends on the branch: 
 
-   * For branches with constant PSFs, there are 9 PSF images in the star field, the lower left of which is perfectly centered within the 48x48 postage stamp (i.e., centered on a corner where 4 pixels meet) and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.  For the multiepoch experiment, the stars that are offset have different offsets in each epoch.
+   * For branches with constant PSFs, there are 9 PSF images in the star field, the lower left of which is perfectly centered within the 48x48 postage stamp (i.e., centered on a corner where 4 pixels meet) and the other 8 of which are offset.  But they are the same underlying PSF, and there is no pixel noise added.  The pixel scale is the same as for the galaxy images.  Note change: in the originally released multiepoch simulations, the stars that were offset had different offsets in each epoch.  In the new version as of mid-December, this is no longer true: the pattern of sub pixel shifts between stars in a star field is the same in each epoch.
 
    * For branches with variable PSFs, there are a large number of stars in the star field.  For convenience, we have distributed them as postage stamps on grids, however the observed positions do not correspond to the true (random) positions, which are given in the catalog.  Noise is included in the images, so the stars have an observationally-motivated S/N distribution from 25 to 400.
 
