@@ -109,7 +109,7 @@ We have a limited number of hard drives containing all the data for participants
 ## Data Analysis
 ### What if I don't know how to (correct for a PSF/combine multiple images/something else)?
 
-We have released some example scripts to do parts of these processes as described [here](https://github.com/barnabytprowe/great3-public/wiki/Public-software-associated-with-the-challenge), and plan to release more around the time of the mid-challenge meeting. You can use that directly for the steps you can't complete yourself, or use it as a template for a new method of your own.  Or you can find collaborators to work with you.  Also, you can opt to only participate in branches for which you have the software - there is no requirement to participate in all branches.
+We have released some example scripts to do parts of these processes as described [here](https://github.com/barnabytprowe/great3-public/wiki/Public-software-associated-with-the-challenge), and plan to release more around the time of the mid-challenge meeting. You can use these directly for the steps you can't complete yourself, or use them as a template for a new method of your own.  Or you can find collaborators to work with you.  Also, you can opt to only participate in branches for which you have the software - there is no requirement to participate in all branches.
 
 ### I know how to do X, but not Y.  Can you match me up with somebody who can do Y, but not X?
 
