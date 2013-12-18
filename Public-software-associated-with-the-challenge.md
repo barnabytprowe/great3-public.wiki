@@ -15,4 +15,4 @@ expected to be competitive with the current state-of-the-art in PSF estimation, 
 be orders of magnitude worse, either.
 
 ### More to come
-Soon after the release of the final challenge dataset, we will distribute a set of basic Python scripts that use simple PSF-correction and PSF estimation methods to analyze all the challenge data.  Participants can use it as an example to learn about the challenge data, and/or modify it to use their own PSF-correction or PSF-estimation routines.
+Soon after the release of the final challenge dataset, we will distribute a set of basic Python scripts that use simple PSF-correction methods to analyze the challenge data.  Participants can use it as an example to learn about the challenge data, and/or modify it to use their own routines.
