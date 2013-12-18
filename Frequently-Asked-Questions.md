@@ -60,7 +60,7 @@ The [Great3 Challenge](http://great3challenge.info) is a shape measurement chall
     
 ### What is the timeline of the challenge? 
 
-We released the first simulations (an alpha release) to the public in August 2013.  After a 2-month validation period, we released a slightly [improved version](https://github.com/barnabytprowe/great3-public/wiki/Information-about-the-beta-release-of-the-challenge-dataset) as a beta release on October 18, 2013, with 12 branches being made available at this time.  This release marks the start of the 6-month challenge period, with the challenge ending April 30, 2013.  The challenge moved from beta release to regular challenge phase in late November.
+We released the first simulations (an alpha release) to the public in August 2013.  After a 2-month validation period, we released a slightly [improved version](https://github.com/barnabytprowe/great3-public/wiki/Information-about-the-beta-release-of-the-challenge-dataset) as a beta release on October 18, 2013, with 12 branches being made available at this time.  This release marks the start of the 6-month challenge period, with the challenge ending April 30, 2013.  The challenge moved from beta release to regular challenge phase in late November, and the rest of the data was released in mid-December.
 
 ### Who can enter?
 
@@ -100,7 +100,7 @@ For detailed science questions, we refer you to the [Great3 Handbook](http://arx
 ## Data
 ### Where is the data?
 
-When it is released, the simulation data will be downloadable from http://great3.projects.phys.ucl.ac.uk/leaderboard/data and a US mirror linked from that site.  Warning: it's about 2TB, downloadable in chunks corresponding to the branches of the challenge.
+The simulation data is downloadable from http://great3.projects.phys.ucl.ac.uk/leaderboard/data and a US mirror linked from that site.  Warning: it's about 3TB, downloadable in chunks corresponding to the branches of the challenge.
 
 ### What if my Internet connection isn't fast enough?
 
@@ -109,7 +109,7 @@ We have a limited number of hard drives containing all the data for participants
 ## Data Analysis
 ### What if I don't know how to (correct for a PSF/combine multiple images/something else)?
 
-When we release the full simulation data set, we plan to release a simple pipeline that can do each step of the processing. You can use that directly for the steps you can't complete yourself, or use it as a template for a new method of your own.  Or you can find collaborators to work with you.  Also, you can opt to only participate in branches for which you have the software - there is no requirement to participate in all branches.
+We have released some example scripts to do parts of these processes as described [here](https://github.com/barnabytprowe/great3-public/wiki/Public-software-associated-with-the-challenge), and plan to release more around the time of the mid-challenge meeting. You can use that directly for the steps you can't complete yourself, or use it as a template for a new method of your own.  Or you can find collaborators to work with you.  Also, you can opt to only participate in branches for which you have the software - there is no requirement to participate in all branches.
 
 ### I know how to do X, but not Y.  Can you match me up with somebody who can do Y, but not X?
 
