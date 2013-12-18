@@ -16,7 +16,7 @@ The FITS images containing the 100x100 grids of galaxies are called **image-###-
 
 The grids correspond to 10x10 degree regions.  The pixel scale depends on the branch: for ground-based images, the pixel scale is 0.2 arcsec, whereas for space-based images, the pixel scale is 0.05 arcsec (single epoch branches) or 0.10 arcsec (multi-epoch branches).  For all but single-epoch space simulations, the galaxies lie at the center of 48x48 pixel postage stamps, modulo sub-pixel offsets to be determined by the participants; for single-epoch space simulations, due to the small pixel scales, we use 96x96 postage stamps.  Note that the postage stamp sizes can be deduced automatically from the catalogs described below, since the galaxy (x, y) positions are always at the centers of postage stamps.
 
-Important reminder: if using pyfits to extract the postage stamps from the 100x100 grids, please remember that the pyfits indexing convention is [y, x] instead of the usual (x, y).
+Important reminder: if using NumPy to extract the postage stamps from the 100x100 grids, please remember that its indexing convention is [y, x] instead of the usual (x, y).
 
 ### Star images
 
