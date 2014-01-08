@@ -14,5 +14,5 @@ Also in `example_scripts/`, the script `psf_models.py` provides a simple, PCA-ba
 expected to be competitive with the current state-of-the-art in PSF estimation, but it should not
 be orders of magnitude worse, either.
 
-### More to come
-Soon after the release of the final challenge dataset, we will distribute a set of basic Python scripts that use simple PSF-correction methods to analyze the challenge data.  Participants can use it as an example to learn about the challenge data, and/or modify it to use their own routines.
+### Basic shear estimation for `control`, `real_galaxy`, `multiepoch`, and `variable_psf` data
+The final two scripts in `example_scripts/` are a pair of scripts to carry out basic shear estimation using a moments-based method in GalSim for any of the above 4 experiments.  The script `simple_shear.py` can be used to estimate shears for all galaxies in a particular subfield, outputting a catalog of shear estimates, and the script `mass_produce_shear.py` can drive `simple_shear.py` to estimate shears for all subfields in a branch.  The outputs of these scripts can be fed directly into the presubmission script.  For `multiepoch` (`variable_psf`) branches, the shear estimation scripts require the outputs of the co-addition script (the PSF modeling script).  For more information, please see the docstrings for this script, and you can also see the performance of these scripts on the GREAT3 leaderboard, for the team called GREAT3_EC.
