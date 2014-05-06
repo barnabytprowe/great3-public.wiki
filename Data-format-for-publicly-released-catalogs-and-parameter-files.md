@@ -6,7 +6,7 @@ The files that were included were intended to enable two types of investigations
 
 1. People can compare their inferred per-object properties with those in the catalogs, and their per-field properties (e.g., the shear) with those in the parameter files.
 
-2. GalSim-style configuration scripts and all catalogs/parameter files were included such that a user can run GalSim and generate all the GREAT3 simulations using GalSim v1.0.1 (for more info on config scripts, see the [GalSim config wiki](https://github.com/GalSim-developers/GalSim/wiki/Config-Documentation-v1.0)).  This includes random seeds, so the noise realizations should be the same.  People can also make simple but interesting modifications, for example, by simply removing the addition of noise from the config file for control, real_galaxy, and multiepoch experiments, users can generate noise-free versions of the GREAT3 images.
+2. GalSim-style configuration scripts and all catalogs/parameter files were included such that a user can run GalSim and generate all the GREAT3 simulations using GalSim v1.0.1 (for more info on config scripts, see the [GalSim config wiki](https://github.com/GalSim-developers/GalSim/wiki/Config-Documentation-v1.0)).  This includes random seeds, so the noise realizations should be the same.  People can also make simple but interesting modifications, for example, by simply removing the addition of noise from the config file for control, variable_psf, and multiepoch experiments, users can generate noise-free versions of the GREAT3 images.
 
 The tar file, 'public-params-catalogs.tar', can be untarred to reveal 20 zipped tar files, one for each branch (for example, 'control-ground-constant-all.tar.gz').  Each of those can be unzipped to reveal the following files and directory structure:
 
@@ -18,7 +18,7 @@ The rest of what is unzipped can be found in a directory with an 'experiment/obs
 
 ### Parameter files
 
-All parameter files are in .yaml format.  If you are not familiar with how to use the python yaml module to read these files, you should check out the examples in the GREAT3 simulation scripts (including a routine that simply reads in one of these parameter files directly into a python dict for you to play with).
+All parameter files are in .yaml format.  If you are not familiar with how to use the python yaml module to read these files, you should check out the examples in the GREAT3 simulation scripts (including a routine that simply reads in one of these parameter files directly into a python dict for you to play with).  The entries in the .yaml files are only cursorily explained below, because most users who want to play with them won't need to do much with them; the catalogs are more interesting.  For the most part the .yaml files are needed for those who want to regenerate sims using the config files in the top-level directories.
 
 ##### Top-level parameters
 
@@ -34,7 +34,42 @@ Parameters for a given subfield are in files named 'subfield_parameters-###.yaml
 
 ##### Epoch parameters
 
-Parameters for a given epoch are in files named 'epoch_parameters-###-#.yaml', where the first number is the subfield and the second is the epoch.
+Parameters for a given epoch are in files named 'epoch_parameters-###-#.yaml', where the first number is the subfield and the second is the epoch.  The epoch parameter files are the most informative, since they inherit information about the relevant field, subfield, and epoch, including details about the noise, the PSF, the shear, the offsets between epochs and between subfields in the field, etc.
 
+### Catalogs
+
+There are also catalogs in FITS format.  Again, there are several types of catalogs as described below.
+
+##### Subfield catalogs
+
+These are catalogs of galaxies in each subfield ('subfield_catalog-###.fits') that contain entries for all 10k galaxies.  The exact contents of the catalog depend on whether it's a parametric experiment (control, multiepoch, variable_psf) or a realistic galaxy experiment (real_galaxy, full).
+
+In both cases, the catalogs contain the following information:
+
+* index: from 0 to 9999
+* (x, y): the (x, y) position in the image, in units of pixels (zero-indexed), rounded to the nearest int.  For example, "23" means it is at the center of the first postage stamp, with 48 pixels on a side, so in a 1-indexed convention, the centroid would be at the edge between pixels 24 and 25 along the x direction.
+* (xshift, yshift): the sub-pixel shift in the centroid of the object
+* (xmin, xmax, ymin, ymax): the postage stamp boundaries in the image
+* (g1, g2, mu): the lensing reduced shear and magnification
+* (g1_intrinsic, g2_intrinsic): the intrinsic g1 and g2 shears
+* ID: a 9-digit identifier for this object.  This number encodes information about where the galaxy lies in the subfield and in the field containing that subfield.
+* gal_sn: the estimated S/N the object should have in the image given its known properties
+* cosmos_ident: the unique COSMOS identifier in the COSMOS galaxy catalog used as the parent sample for the simulations
+
+For real galaxies, there is the following additional information:
+* rot_angle_radians: the rotation angle (in radians) by which to rotate the galaxy when rendering the image, so as to achieve shape noise cancellation (constant shear) or B-mode shape noise (variable shear).
+* size_rescale, flux_rescale: factors by which to rescale the size and flux of the galaxy to get the desired galaxy sample.
+
+For parametric galaxies, there is the following additional information:
+* (bulge_n, bulge_hlr, bulge_q, bulge_beta_radians, bulge_flux): the Sersic n, half-light-radius (arc sec), axis ratio, position angle in radians, and flux to feed into GalSim to make the first component of the galaxy.
+* (disk_hlr, disk_q, disk_beta_radians, disk_flux): the half-light-radius etc. to feed into GalSim to make the second component of the galaxy, always with Sersic n=1.  Note that some galaxies only have one component, in which case disk_flux will be zero.
+
+There's no PSF information here because that can differ for each epoch.
+
+##### Epoch catalogs
+
+The epoch catalogs ('epoch_catalog-###-#.fits') contain an entry for all 10k galaxies in the image, including information for rendering them in this particular epoch.  Thus, it includes all the entries about specifying the *galaxy* parameters from the subfield catalogs, but it also includes PSF information.
+
+** keep going...**
 
 **deep data**
