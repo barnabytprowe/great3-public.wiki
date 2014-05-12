@@ -1,5 +1,3 @@
-**_Note: this page is about data that will shortly be going public.   This note at the top will be removed once it is actually public._**
-
 We have now released all the parameter and configuration files, and catalog files, for the GREAT3 challenge.  You can find them on our [data download page](http://great3.projects.phys.ucl.ac.uk/leaderboard/data), down at the bottom in the "Other data files" category, the file named 'public-params-catalogs.tar' (50 GB).
 
 The files that were included were intended to enable two types of investigations:
