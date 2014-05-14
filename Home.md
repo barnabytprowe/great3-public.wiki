@@ -8,3 +8,4 @@ Welcome to the great3-public wiki!  This wiki will be regularly updated.  Curren
 
 There are some additional GREAT3 resources now that the challenge ended (April 30, 2014).  These include:
 * The data format for the publicly released catalogs and parameter files for all branches is described [here](https://github.com/barnabytprowe/great3-public/wiki/Data-format-for-publicly-released-catalogs-and-parameter-files).
+* How to use the soon-to-be released metric evaluation scripts to calculate your own GREAT3 metrics is described [here](https://github.com/barnabytprowe/great3-public/wiki/Using-the-GREAT3-metric-evaluation-scripts-and-catalogs)
