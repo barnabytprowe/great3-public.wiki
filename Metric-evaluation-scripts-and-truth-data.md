@@ -1,5 +1,3 @@
-***NOTE THIS PAGE IS STILL UNDER CONSTRUCTION, AWAITING THE RELEASE OF THE GREAT3 SIMULATION CODE AND METRIC EVALUATION SCRIPTS TO THE PUBLIC.  ONCE THIS IS DONE, THIS WARNING WILL BE REMOVED***
-
 If you wish to run the GREAT3 metric evaluation code on your own submissions, you can do this using the script `metrics/evaluate.py` within the [great3-public](https://github.com/barnabytprowe/great3-public) repository.
 
 This module contains the routines used to efficiently calculate the metrics on the GREAT3 server for each submission.  It is quite heavily documented, so hopefully you will be able to use and understand it without too much trouble. But please post on the [Issues pages](https://github.com/barnabytprowe/great3-public/issues?state=open) if you are having any problems.
