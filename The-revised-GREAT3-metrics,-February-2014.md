@@ -1,3 +1,3 @@
-In February 2014 we revised the GREAT3 metrics to improve their performance, and [this document](https://dl.dropboxusercontent.com/u/495780/GREAT3/Metrics/Why_Update_Metrics.pdf) explains why this was done.
+In February 2014 we revised the GREAT3 metrics to improve their performance, and [this document](https://dl.dropboxusercontent.com/u/495780/GREAT3/Metrics/Why_Update_Metrics.pdf) explains how and why this was done.
 
 It includes plots from an uncertainty of analysis of GREAT3 metric scores, performed using simulations with improved estimates of individual shear uncertainties derived from actual submissions.  Please take a look!
