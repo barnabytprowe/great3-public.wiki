@@ -5,7 +5,7 @@ Welcome to the great3-public wiki!  This wiki will be regularly updated.  Curren
 * Information about sign conventions for shears to be submitted can be obtained [here](https://github.com/barnabytprowe/great3-public/wiki/Shear-convention-test-card).
 * Information on the file format for submissions can be obtained [here](https://github.com/barnabytprowe/great3-public/wiki/Submission-format).
 * A list of publicly-available pieces of software associated with the challenge is located [here](https://github.com/barnabytprowe/great3-public/wiki/Public-software-associated-with-the-challenge).
-* Information about the GREAT3 metrics following the revision of February 2014 are available [here](https://github.com/barnabytprowe/great3-public/wiki/The-revised-GREAT3-metrics,-February-2014).
+* Information about the metrics following the revision of February 2014 is available [here](https://github.com/barnabytprowe/great3-public/wiki/The-revised-GREAT3-metrics,-February-2014).
 
 There are some additional GREAT3 resources now that the challenge ended (April 30, 2014).  These include:
 * The data format for the publicly released catalogs and parameter files for all branches is described [here](https://github.com/barnabytprowe/great3-public/wiki/Data-format-for-publicly-released-catalogs-and-parameter-files).
