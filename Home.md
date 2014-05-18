@@ -1,4 +1,4 @@
-Welcome to the great3-public wiki!  This wiki will be regularly updated.  Currently, the following information is available here:
+Welcome to the great3-public wiki!  This wiki will be regularly updated.  Currently, the following information is available:
 * [Basic references](https://github.com/barnabytprowe/great3-public/wiki/Basic-references) contains what you need to get started and learn about the challenge.
 * The [FAQ](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions) has more detailed answers to questions about the challenge.
 * The challenge data format is explained [here](https://github.com/barnabytprowe/great3-public/wiki/Challenge-dataset-format).
@@ -8,5 +8,5 @@ Welcome to the great3-public wiki!  This wiki will be regularly updated.  Curren
 * Information about the metrics following the revision of February 2014 is available [here](https://github.com/barnabytprowe/great3-public/wiki/The-revised-GREAT3-metrics,-February-2014).
 
 There are some additional GREAT3 resources now that the challenge ended (April 30, 2014).  These include:
-* The data format for the publicly released catalogs and parameter files for all branches is described [here](https://github.com/barnabytprowe/great3-public/wiki/Data-format-for-publicly-released-catalogs-and-parameter-files)
-* How to use the metric evaluation scripts to calculate your own GREAT3 metrics is described [here](https://github.com/barnabytprowe/great3-public/wiki/Metric-evaluation-scripts-and-truth-data)
+* The data format for the publicly released catalogs and parameter files for all branches is described [here](https://github.com/barnabytprowe/great3-public/wiki/Data-format-for-publicly-released-catalogs-and-parameter-files).
+* How to use the metric evaluation scripts to calculate your own GREAT3 metrics is described [here](https://github.com/barnabytprowe/great3-public/wiki/Metric-evaluation-scripts-and-truth-data).
