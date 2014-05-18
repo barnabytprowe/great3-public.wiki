@@ -1,3 +1,5 @@
+This page describes the pieces of software that were available on the [great3-public](https://github.com/barnabytprowe/great3-public) repository throughout the GREAT3 challenge.
+
 ### Preparing a submission
 The pre-submission script `presubmission.py` enables participants to get their submissions in the required format.  It can be downloaded from https://github.com/barnabytprowe/great3-public in the folder `presubmission_script/` (if you're not familiar with GitHub, see [this question on the FAQ](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-download-the-software-to-get-started) for more information on possible ways to download it).  Significant updates to this script, such as are necessary if the simulations get updated, will be announced on our [mailing list](https://lists.andrew.cmu.edu/mailman/listinfo/great3-participants), so if you're using the script you probably will want to sign up.  Minor updates may occur without announcement, so we suggest that you make sure to use the latest version before submitting.
 
