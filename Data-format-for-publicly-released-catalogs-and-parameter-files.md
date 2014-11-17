@@ -1,4 +1,4 @@
-We have now released all the parameter and configuration files, and catalog files, for the GREAT3 challenge.  You can find them on our [data download page](http://great3.projects.phys.ucl.ac.uk/leaderboard/data), down at the bottom in the "Other data files" category, the file named 'public-params-catalogs.tar' (50 GB).
+We have now released all the parameter and configuration files, and catalog files, for the GREAT3 challenge.  You can find them on our [data download page](http://great3.jb.man.ac.uk/leaderboard/data), down at the bottom in the "Other data files" category, the file named 'public-params-catalogs.tar' (50 GB).
 
 The files that were included were intended to enable two types of investigations:
 
@@ -76,4 +76,3 @@ Parameters for a given subfield are in files named 'subfield_parameters-###.yaml
 ##### Epoch parameters
 
 Parameters for a given epoch are in files named 'epoch_parameters-###-#.yaml', where the first number is the subfield and the second is the epoch.  The epoch parameter files are the most informative, since they inherit information about the relevant field, subfield, and epoch, including details about the noise, the PSF, the shear, the offsets between epochs and between subfields in the field, etc.
-
