@@ -6,7 +6,4 @@ For the functions used to directly evaluate the GREAT3 metrics, see `q_constant(
 
 This code requires the GREAT3 metric evaluation truth data to have been fully unpacked into the directory specified by the path in `TRUTH_DIR`, which needs to be set by user as a module scope variable in `evaluate.py`.  Please do make sure you update `TRUTH_DIR` in `evaluate.py` to match the location of the truth data on your system.
 
-The metric evaluation truth data is available for download as an archive from the [GREAT3 Leaderboard Data download page](http://great3.jb.man.ac.uk/leaderboard/data), along with a README describing its contents.  Links to these files are also given below:
-
-* [great3_metric_evaluation_truth_readme.txt](http://great3.jb.man.ac.uk/leaderboard/data/public/great3_metric_evaluation_truth_readme.txt) Description of the GREAT3 metric evaluation truth catalogs
-* [great3_metric_evaluation_truth.tar](http://great3.jb.man.ac.uk/leaderboard/data/public/great3_metric_evaluation_truth.tar) Archive of GREAT3 truth tables required to run the metric calculator.
+The metric evaluation truth data is available for download as described in the [README in this repository](https://github.com/barnabytprowe/great3-public/blob/master/README.md) - the `truth` subdirectory in the download site.
