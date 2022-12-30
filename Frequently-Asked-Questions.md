@@ -7,7 +7,6 @@
  - [What if I don't know anything about astronomy/cosmology?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-if-i-dont-know-anything-about-astronomycosmology)
  - [What is this GalSim thing you keep talking about?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-is-this-galsim-thing-you-keep-talking-about)
  - [What do I need to be able to enter?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-do-i-need-to-be-able-to-enter)
- - [How do I keep up-to-date on the challenge?  Do you have a mailing list?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-keep-up-to-date-on-the-challenge--do-you-have-a-mailing-list)
 
 **[Science](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#science)**
  - [Where do the galaxy images come from?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-do-the-galaxy-images-come-from)
@@ -15,7 +14,6 @@
 
 **[Data](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#data)**
  - [Where is the data?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#where-is-the-data)
- - [What if my Internet connection isn't fast enough?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-if-my-internet-connection-isnt-fast-enough)
 
 **[Data Analysis](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#data-analysis)**
  - [What if I don't know how to (correct for a PSF/combine multiple images/something else)?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#what-if-i-dont-know-how-to-correct-for-a-psfcombine-multiple-imagessomething-else)
@@ -43,9 +41,6 @@ By myself?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked
  - [How do I download the software to get started?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#how-do-i-download-the-software-to-get-started)
  - [Why are you doing this on GitHub, anyway?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#why-are-you-doing-this-on-github-anyway)
 
-**[Meetings and Conferences](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#meetings-and-conferences)**
- - [Do you have meetings or conferences?  If so, how do I get involved?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#do-you-have-meetings-or-conferences--if-so-how-do-i-get-involved)
-
 **[Other](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#other)**
  - [Who's organizing this?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#whos-organizing-this)
  - [What's this executive committee thing?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked-Questions#whats-this-executive-committee-thing)
@@ -56,7 +51,7 @@ By myself?](https://github.com/barnabytprowe/great3-public/wiki/Frequently-Asked
 ## Overview
 ### What is the Great3 Challenge?
 
-The [Great3 Challenge](http://great3challenge.info) is a shape measurement challenge for [weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing). In order to learn about the universe with weak lensing, we have to understand how well we can actually measure the galaxy shapes that go into our measurements. This blinded challenge helps us see how the various methods compare to each other and how different effects impact our results.  We hope it will be useful both for people with existing shape measurement codes they'd like to test, and for people from non-astronomy fields who think this is an interesting computational problem and want to get involved.  There is more detailed information in the [Great3 Handbook](http://adsabs.harvard.edu/abs/2014ApJS..212....5M).
+The GREAT3 Challenge is a shape measurement challenge for [weak gravitational lensing](https://en.wikipedia.org/wiki/Weak_gravitational_lensing). In order to learn about the universe with weak lensing, we have to understand how well we can actually measure the galaxy shapes that go into our measurements. This blinded challenge helps us see how the various methods compare to each other and how different effects impact our results.  We hope it will be useful both for people with existing shape measurement codes they'd like to test, and for people from non-astronomy fields who think this is an interesting computational problem and want to get involved.  There is more detailed information in the [Great3 Handbook](http://adsabs.harvard.edu/abs/2014ApJS..212....5M).
     
 ### What is the timeline of the challenge? 
 
@@ -84,10 +79,6 @@ There are also pre-submission scripts on this repository (see [here](https://git
 
 You do NOT need to know anything about weak lensing or shape measurement before you begin. We have an overview in the [handbook](http://adsabs.harvard.edu/abs/2014ApJS..212....5M), and you can also follow the steps of the simple pipeline once it is released.
 
-### How do I keep up-to-date on the challenge?  Do you have a mailing list?
-
-We do have a mailing list: [great3-participants](https://lists.andrew.cmu.edu/mailman/listinfo/great3-participants).  You can also watch this repository for updates if you have a GitHub account (click on the "Watch" button at the top of the page, and change your selection to "Watching").
-
 ## Science
 ### Where do the galaxy images come from?
 
@@ -100,11 +91,7 @@ For detailed science questions, we refer you to the [Great3 Handbook](http://ads
 ## Data
 ### Where is the data?
 
-The simulation data is downloadable from http://great3.jb.man.ac.uk/leaderboard/data and a US mirror linked from that site.  Warning: it's about 3TB, downloadable in chunks corresponding to the branches of the challenge.
-
-### What if my Internet connection isn't fast enough?
-
-We have a limited number of hard drives containing all the data for participants who can't download everything.  You can apply to us to send one to you; you'll have to make a commitment to participate in the challenge, though.
+A description of where to download the data may be found in the [README for this repository](https://github.com/barnabytprowe/great3-public/blob/master/README.md).
 
 ## Data Analysis
 ### What if I don't know how to (correct for a PSF/combine multiple images/something else)?
@@ -132,8 +119,6 @@ Yes; yes (see the previous question); yes; yes.
 
 A *team* is a group of people working together; a *method* is a specific variety of analysis performed by a team.  You can submit more than one method to each branch, but only your highest-scoring method will appear on the leaderboards.  Regardless of how many methods you have, you may only make 1 submission per branch per day.  
 
-There is more information on what constitutes a method on the [Great3 leaderboard page](http://great3.jb.man.ac.uk/leaderboard/).
-
 ### Why are there asterisks next to some teams?
 
 Teams with significant contributions from members of the Great3 Executive Committee are not eligible to win, so they get asterisks next to their names.  They won't be counted for prizes (so, if a team with an asterisk gets the highest score in a branch, and a team without an asterisk gets the second-highest score, the team with the second-highest score would still get the first-place points).
@@ -141,7 +126,7 @@ Teams with significant contributions from members of the Great3 Executive Commit
 ## Submissions
 ### Where do I submit my results?
 
-On the [Great3 leaderboard website](http://great3.jb.man.ac.uk/leaderboard/.
+The challenge is long over, so you can just analyze them yourself using the scripts in this repository, but not submit them anywhere.
 
 ### What format do my results need to be in?
 
@@ -180,11 +165,6 @@ We also have a GalSim file that describes some features of GitHub we've found to
 
 We've found that GitHub is an easy way to organize lots of people working on a project, with good support for side-projects and branches.  It also lets us keep the software and the discussion about the software in close contact.
 
-## Meetings and Conferences
-### Do you have meetings or conferences?  If so, how do I get involved?
-
-We do.  We had a Great3 Kickoff Meeting in Pasadena, CA from August 20-22 (Tues-Thurs).  See [this website](http://www.great3challenge.info/?q=kickoff) for information and for PDFs of talks.  A mid-challenge meeting took place in early January - see announcement [here](http://www.great3challenge.info/?q=midchallengeworkshop).  There was also a meeting after the close of the challenge at Carnegie Mellon University in Pittsburgh, PA, USA.
-
 ## Other
 ### Who's organizing this?
 
@@ -198,13 +178,11 @@ The executive committee contains the people who know the challenge parameters.  
 
 ### How do I get in touch with the organizers?
 
-You can:
-- Open an issue on GitHub
-- Send an email to challenge@great3challenge.info
+You can open an issue on GitHub
 
 ### Where can I find more information?
 
-We suggest the [Great3 website](http://great3challenge.info/), the [Great3 Handbook](http://adsabs.harvard.edu/abs/2014ApJS..212....5M), the [GalSim reference paper](http://adsabs.harvard.edu/abs/2014arXiv1407.7676R), the [leader board website](http://great3.jb.man.ac.uk/leaderboard/), and the [issues page of this repository](https://github.com/barnabytprowe/great3-public/issues).
+We suggest the [Great3 Handbook](http://adsabs.harvard.edu/abs/2014ApJS..212....5M) and [results paper](https://ui.adsabs.harvard.edu/abs/2015MNRAS.450.2963M/abstract), the [GalSim reference paper](http://adsabs.harvard.edu/abs/2014arXiv1407.7676R), and the [issues page of this repository](https://github.com/barnabytprowe/great3-public/issues).
 
 ### Where can I ask more questions?
 
